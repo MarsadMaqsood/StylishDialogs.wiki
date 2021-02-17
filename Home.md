@@ -1,7 +1,7 @@
 ## What's in 0.1.0
 - Set custom view
 ```
-        dialog.setCustomView(editText);
+dialog.setCustomView(editText);
 ```
 - More convenient interface to bind listeners (like in AlertDialog)
 ```
@@ -52,35 +52,35 @@ dialog.setNeutralButton("Neutral", new StylishAlertDialog.OnStylishClickListener
 - Third neutral button with own listener, colors, methods and etc.
 - Disable buttons
 ```
-        dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
-        dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setEnabled(false);
+dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
+dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setEnabled(false);
 ```
 - Hide buttons after changing alert type
 ```
-        dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setVisibility(View.GONE);
-        dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setVisibility(View.GONE);
+dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setVisibility(View.GONE);
+dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setVisibility(View.GONE);
 ```
 - Set buttons stroke width
 ```
-        dialog.setStrokeWidth(12f);
+dialog.setStrokeWidth(12f);
 ```
 - Dark style of dialogs
 - Ability to make dialogs without buttons
 - Support of HTML tags
 - Set text size
 ```
-        dialog.setContentTextSize(int value);
+dialog.setContentTextSize(int value);
 ```
 - Set background color of buttons
 ```
-        dialog.setConfirmButtonBackgroundColor(Integer color);
-        dialog.setCancelButtonBackgroundColor(Integer color);
-        dialog.setNeutralButtonBackgroundColor(Integer color);
+dialog.setConfirmButtonBackgroundColor(Integer color);
+dialog.setCancelButtonBackgroundColor(Integer color);
+dialog.setNeutralButtonBackgroundColor(Integer color);
 ```
         
 - Set button text color
 ```
-        dialog.setConfirmButtonTextColor(Integer color);
-        dialog.setCancelButtonTextColor(Integer color);
-        dialog.setNeutralButtonTextColor(Integer color);
+dialog.setConfirmButtonTextColor(Integer color);
+dialog.setCancelButtonTextColor(Integer color);
+dialog.setNeutralButtonTextColor(Integer color);
 ```
