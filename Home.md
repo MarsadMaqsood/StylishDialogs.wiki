@@ -1,18 +1,3 @@
-## What's in 0.1.4
-- Fixed Button color not changing while using the Material theme.
-- Change button color
-```
-dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setBackgroundTintList(ColorStateList.valueOf(Color.GREEN));
-
-dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setBackgroundTintList(ColorStateList.valueOf(Color.YELLOW));
-```
-
-## What's in 0.1.1
-- Confirm Button background color changed
-- Bug Fixes
-
-
-## What's in 0.1.0
 - Set custom view
 ```
 dialog.setCustomView(editText);
@@ -69,12 +54,12 @@ dialog.setNeutralButton("Neutral", new StylishAlertDialog.OnStylishClickListener
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
 dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setEnabled(false);
 ```
-- Hide buttons after changing alert type
+- Hide buttons after changing the alert type
 ```
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setVisibility(View.GONE);
 dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setVisibility(View.GONE);
 ```
-- Set buttons stroke width
+- Set the buttons stroke width
 ```
 dialog.setStrokeWidth(12f);
 ```
@@ -85,6 +70,14 @@ dialog.setStrokeWidth(12f);
 ```
 dialog.setContentTextSize(int value);
 ```
+
+- Change button color
+```
+dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setBackgroundTintList(ColorStateList.valueOf(Color.GREEN));
+
+dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setBackgroundTintList(ColorStateList.valueOf(Color.YELLOW));
+```
+
 - Set background color of buttons
 ```
 dialog.setConfirmButtonBackgroundColor(Integer color);
