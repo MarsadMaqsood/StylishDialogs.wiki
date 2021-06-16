@@ -1,3 +1,12 @@
+## What's in 0.1.4
+- Fixed Button color not changing while using the Material theme.
+- Change button color
+```
+dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setBackgroundTintList(ColorStateList.valueOf(Color.GREEN));
+
+dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setBackgroundTintList(ColorStateList.valueOf(Color.YELLOW));
+```
+
 ## What's in 0.1.1
 - Confirm Button background color changed
 - Bug Fixes
