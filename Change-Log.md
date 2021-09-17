@@ -1,5 +1,5 @@
 ## What's in 0.1.5
-- Fixed issue (Where `Natural Button`'s left side not showing properly).
+- Fixed issue (Where `Neutral Button`s left side not showing properly).
 
 ## What's in 0.1.4.4
 - Bug fixes
