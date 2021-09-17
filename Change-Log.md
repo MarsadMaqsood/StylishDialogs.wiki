@@ -1,5 +1,11 @@
+## What's in 0.1.5
+- Fixed issue (Where `Natural Button`'s left side not showing properly).
+
+## What's in 0.1.4.4
+- Bug fixes
+
 ## What's in 0.1.4
-- Fixed Button color not changing while using Material theme.
+- Fixed Button color not changing while using the Material theme.
 - Change button color
 ```
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setBackgroundTintList(ColorStateList.valueOf(Color.GREEN));
@@ -69,12 +75,12 @@ dialog.setNeutralButton("Neutral", new StylishAlertDialog.OnStylishClickListener
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
 dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setEnabled(false);
 ```
-- Hide buttons after changing alert type
+- Hide buttons after changing the alert type
 ```
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setVisibility(View.GONE);
 dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setVisibility(View.GONE);
 ```
-- Set buttons stroke width
+- Set the buttons stroke width
 ```
 dialog.setStrokeWidth(12f);
 ```
