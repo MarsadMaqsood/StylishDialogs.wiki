@@ -10,12 +10,21 @@ dialog.setOnShowListener(new DialogInterface.OnShowListener() {
     
     }
 });
+
+dialog.setOnDismissListener(new DialogInterface.OnDismissListener() {
+        @Override
+        public void onDismiss(DialogInterface dialogInterface) {
+            //dialog dismissed
+            //dialog dismissed with animation
+
+        }
+});
     
 dialog.setCancelClickListener(new StylishAlertDialog.OnStylishClickListener() {
         @Override
         public void onClick(StylishAlertDialog stylishDialog) {
-            //Dismiss dialog with animation
-            stylishDialog.dismissWithAnimation();
+            //dialog canceled
+            
         }
 });
     
