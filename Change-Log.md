@@ -1,5 +1,5 @@
 ## What's in 0.1.5
-- Fixed issue (Where `Neutral Button`s left side not showing properly).
+- Fixed issue (Where the left side of the `Neutral Button` was not showing properly).
 
 ## What's in 0.1.4.4
 - Bug fixes
@@ -69,7 +69,7 @@ dialog.setNeutralButton("Neutral", new StylishAlertDialog.OnStylishClickListener
 });
     
 ```
-- Third neutral button with own listener, colors, methods and etc.
+- Third neutral button with own listener, colors, methods, etc.
 - Disable buttons
 ```
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
