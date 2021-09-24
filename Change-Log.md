@@ -1,8 +1,17 @@
+## What's in 0.1.7
+Added
+- This will automatically dismiss the dialog when the button is pressed.
+```java
+.setDismissOnClick(boolean dismissOnClick)
+```
+
+
+
 ## What's in 0.1.6
 Added
 ```java
-.setCancellable(false)
-.setCancelledOnTouchOutside(false)
+.setCancellable(boolean cancellable)
+.setCancelledOnTouchOutside(boolean cancelOnTouchOutside)
 
 ```
 
