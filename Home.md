@@ -14,7 +14,7 @@
 
 - Set custom view
 ```java
-dialog.setCustomView(editText);
+dialog.setCustomView(editText, true);
 ```
 - More convenient interface to bind listeners (like in AlertDialog)
 ```java
