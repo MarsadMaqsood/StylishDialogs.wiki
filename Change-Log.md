@@ -1,3 +1,8 @@
+## What's in 0.1.8
+Fixed bug in `setCustomView()` Where contentText is `GONE` when added custom view
+.setCustomView(View view, boolean withContent)
+
+
 ## What's in 0.1.7
 Added
 - This will automatically dismiss the dialog when the button is pressed.
