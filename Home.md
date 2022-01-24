@@ -1,4 +1,4 @@
-# Table of contents
+# Table of Contents
 1. [Dialog Type](#dialogType)
 2. [Title Text](#titleText)
 3. [Content Text](#contentText)
