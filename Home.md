@@ -1,22 +1,67 @@
+# Table of contents
+1. [Dialog Type](#dialogType)
+2. [Title Text](#titleText)
+3. [Content Text](#contentText)
+4. [Cancelled On Touch Outside](#dismiss)
+5. [Dialog Cancellation](#cancellation)
+6. [Custom View](#customView)
+7. [Listeners](#listeners)
+8. [Buttons](#buttons)
+9. [Customization](#customization)
+10. [Dialog Gravity](#gravity)
 
-- Prevent dialog from dismissing when clicked outside the dialog.
+
+- Dialog Type <a name="dialogType"></a>
 ```java
-.setCancelledOnTouchOutside(false)
+StylishAlertDialog.NORMAL
+StylishAlertDialog.ERROR
+StylishAlertDialog.SUCCESS
+StylishAlertDialog.WARNING
+StylishAlertDialog.PROGRESS
+StylishAlertDialog.CUSTOM_IMAGE
+
+StylishAlertDialog(Context context, StylishAlertDialog stylishAlertDialog);
+
+//Initialize dialog
+StylishAlertDialog dialog = new StylishAlertDialog(this, StylishAlertDialog.NORMAL);
+```
+
+- Title Text <a name="titleText"></a>
+
+```
+dialog.setTitleText(String text)
+```
+
+- Content Text <a name="contentText"></a>
+```java
+dialog.setContentText(String text)
+```
+
+- Prevent dialog from dismissing when clicked outside the dialog <a name="dismiss"></a>
+```java
+dialog.setCancelledOnTouchOutside(false)
 
 ```
 
-- Prevent dialog from cancelling.
+
+- Prevent dialog from cancelling <a name="cancellation"></a>
 ```java
-.setCancellable(false)
+dialog.setCancellable(false)
 
 ```
 
 
-- Set custom view
+- Set custom view <a name="customView"></a>
 ```java
-dialog.setCustomView(editText, true);
+dialog.setCustomView(View view, boolean withContent)
+//set withContent to true if you want to show content text with custom view
+
+//For example
+View view = LayoutInflater.from(this).inflate(R.layout.custom_view,null, false);
+dialog.setCustomView(view, true);
+//dialog.setCustomView(editText, true);
 ```
-- More convenient interface to bind listeners (like in AlertDialog)
+- More convenient interface to bind listeners (like in AlertDialog) <a name="listeners"></a>
 ```java
 dialog.setOnShowListener(new DialogInterface.OnShowListener() {
     @Override
@@ -71,7 +116,7 @@ dialog.setNeutralButton("Neutral", new StylishAlertDialog.OnStylishClickListener
 });
     
 ```
-- Third neutral button with own listener, colors, methods and etc.
+- Third neutral button with own listener, colors, methods and etc  <a name="buttons"></a>
 - Disable buttons
 ```java
 dialog.getButton(StylishAlertDialog.BUTTON_CONFIRM).setEnabled(false); 
@@ -86,7 +131,7 @@ dialog.getButton(StylishAlertDialog.BUTTON_CANCEL).setVisibility(View.GONE);
 ```java
 dialog.setStrokeWidth(12f);
 ```
-- Dark style of dialogs
+- Dark style of dialogs <a name="customization"></a>
 - Ability to make dialogs without buttons
 - Support of HTML tags
 - Set text size
@@ -113,4 +158,9 @@ dialog.setNeutralButtonBackgroundColor(Integer color);
 dialog.setConfirmButtonTextColor(Integer color);
 dialog.setCancelButtonTextColor(Integer color);
 dialog.setNeutralButtonTextColor(Integer color);
+```
+
+- Set Dialog Gravity <a name="gravity"></a>
+```java
+dialog.getWindow().setGravity(Gravity.CENTER);
 ```
