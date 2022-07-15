@@ -1,9 +1,12 @@
+## What's in 0.1.10
+- Upgraded to Gradle 7.2.1
+- Removed unnecessary code
+
 ## What's in 0.1.9
 - Upgraded to Gradle 7.1.2
 - Upgraded `compileSdkVersion` to 32
 - Added Kotlin code examples in the example app
 - Added support for Kotlin in the example app
-
 
 ## What's in 0.1.8
 Fixed bug in `setCustomView()` Where contentText is `GONE` when added custom view
