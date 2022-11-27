@@ -1,10 +1,15 @@
+## What's in 1.0.0
+- Upgraded to Gradle 7.3.1
+- Upgraded `targetSdkVersion` to 33
+- Fixed [#8](https://github.com/MarsadMaqsood/StylishDialogs/issues/8)
+
 ## What's in 0.1.10
 - Upgraded to Gradle 7.2.1
 - Removed unnecessary code
 
 ## What's in 0.1.9
 - Upgraded to Gradle 7.1.2
-- Upgraded `compileSdkVersion` to 32
+- Upgraded `targetSdkVersion` to 32
 - Added Kotlin code examples in the example app
 - Added support for Kotlin in the example app
 
